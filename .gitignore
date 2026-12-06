@@ -1,0 +1,38 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Sensitive material - never commit secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Large forensic evidence should be stored separately
+*.pcap
+*.pcapng
+*.E01
+*.001
+*.dd
+*.raw
+*.mem
+*.dmp
